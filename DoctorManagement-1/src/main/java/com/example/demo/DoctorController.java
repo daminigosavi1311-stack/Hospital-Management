@@ -7,7 +7,7 @@ import org.springframework.web.bind.annotation.RestController;
 
 @RestController
 public class DoctorController {
-	@PostMapping("addDoctor")
+	@PostMapping("addDoctor/getAppointment")
 	String addEmployee(@RequestBody Doctor d) {
 
 		DoctorService ds = new DoctorService();
